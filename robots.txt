@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://callumgbrown-png.github.io/niche-calculators/sitemap.xml
